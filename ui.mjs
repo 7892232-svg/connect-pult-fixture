@@ -1,6 +1,6 @@
 import {makeRequest,openReply} from './client.mjs';import {render} from './render.mjs';
 // Safe placeholders; production/pilot deployment requires exact independent origins after approval.
-const UI='https://7892232-svg.github.io',RELAY='https://fxt-918ab471d8dff74d593ecb799eea4f99.connect-pult-test.workers.dev';
+const UI='https://7892232-svg.github.io',RELAY='https://fxt-872d3ee464f82c6a79f3545744fe74be.connect-pult-test.workers.dev';
 const b64=s=>Uint8Array.from(atob(s),x=>x.charCodeAt(0));
 const valid=x=>typeof x==='string'&&/^[A-Za-z0-9_-]{43}$/.test(x);
 export function parse(c,now){
